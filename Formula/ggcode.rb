@@ -5,21 +5,21 @@
 class Ggcode < Formula
   desc "AI coding agent for the terminal with TUI, MCP, and IM integrations."
   homepage "https://github.com/topcheer/ggcode"
-  version "1.3.300"
+  version "1.3.301"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/topcheer/ggcode/releases/download/v1.3.300/ggcode_darwin_x86_64.tar.gz"
-      sha256 "79de2bc58e242c336d5903a8ae305569d2dc760a48a9cbd5373a80c2a26d8aa0"
+      url "https://github.com/topcheer/ggcode/releases/download/v1.3.301/ggcode_darwin_x86_64.tar.gz"
+      sha256 "9335cfc52cb33991738891fc38cb58f27575707df6acdae6959049780df15705"
 
       define_method(:install) do
         bin.install "ggcode"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/topcheer/ggcode/releases/download/v1.3.300/ggcode_darwin_arm64.tar.gz"
-      sha256 "4910d21057b83d526bcd355b78c570e4440c32efc8f69b40e5025349edb12617"
+      url "https://github.com/topcheer/ggcode/releases/download/v1.3.301/ggcode_darwin_arm64.tar.gz"
+      sha256 "253adf4ff2a86fd1c7aa1b42f2af4c27faf1d4a6a8896ca3f188a78a654ae97d"
 
       define_method(:install) do
         bin.install "ggcode"
@@ -29,15 +29,15 @@ class Ggcode < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/topcheer/ggcode/releases/download/v1.3.300/ggcode_linux_x86_64.tar.gz"
-      sha256 "d241fa1b8a033eceb4f2c42dceff04a587d935223491edeb41b3ee6b52f05fe4"
+      url "https://github.com/topcheer/ggcode/releases/download/v1.3.301/ggcode_linux_x86_64.tar.gz"
+      sha256 "e0c435a4d28ccd438cb4d3cf82f43b5a0305501d0abd4903ca2100c3a8380bf6"
       define_method(:install) do
         bin.install "ggcode"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/topcheer/ggcode/releases/download/v1.3.300/ggcode_linux_arm64.tar.gz"
-      sha256 "12e8599a54f5b69c066b8d83cadbc3d25d5fec64d984681a7f00dff4a654346a"
+      url "https://github.com/topcheer/ggcode/releases/download/v1.3.301/ggcode_linux_arm64.tar.gz"
+      sha256 "219a7b08339a9b56dd7919bc358a37912e7fd7564cdd46b17ce6deee08bb6c00"
       define_method(:install) do
         bin.install "ggcode"
       end
