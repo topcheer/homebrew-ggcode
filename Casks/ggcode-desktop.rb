@@ -1,9 +1,9 @@
 # This file is auto-generated. DO NOT EDIT.
 cask "ggcode-desktop" do
-  version "1.3.305"
+  version "1.3.306"
 
   url "https://github.com/topcheer/ggcode/releases/download/v#{version}/ggcode-desktop_#{version}_darwin_universal.dmg"
-  sha256 "5af161cb3cdae31b861890c84cfddc7f12c63b8b51cf3d78978ca68825b62def"
+  sha256 "e8fd50e570e4233b01411203848edb314f06dd33190987b745ed03c446fb6f3f"
 
   name "GGCode Desktop"
   desc "AI coding agent with a native desktop interface."
