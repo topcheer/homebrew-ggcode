@@ -2,28 +2,28 @@
 class GgcodeDesktop < Formula
   desc "AI coding agent with a native desktop interface."
   homepage "https://github.com/topcheer/ggcode"
-  version "1.3.308"
+  version "1.3.309"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/topcheer/ggcode/releases/download/v#{version}/ggcode-desktop_#{version}_darwin_amd64"
-      sha256 "3eefecdb504ab54ef91239c008693081659969efaf2b78212bc6a73f47605068"
+      sha256 "b3ba6764c3fba73b126d41c0dcf3388f2a835f6f9063d076fec0ec37a7a542d8"
     end
     on_arm do
       url "https://github.com/topcheer/ggcode/releases/download/v#{version}/ggcode-desktop_#{version}_darwin_arm64"
-      sha256 "35b5dba02dae3dde020fe7814a82909e78e17a2cd778566d129512525b05f9e5"
+      sha256 "c8f2506b20dc059dabffabca1d0eede511fdc6d6a0097817cf4d8c4433675212"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/topcheer/ggcode/releases/download/v#{version}/ggcode-desktop_#{version}_linux_amd64"
-      sha256 "988f65b85be9df48984efd396899dcf995d1d16b9616d3cc6f02c583bdc4c634"
+      sha256 "b73c679daf99391590fcb2ad956869f8e4efd500bafe7aac81eb665c4a6b42c3"
     end
     on_arm do
       url "https://github.com/topcheer/ggcode/releases/download/v#{version}/ggcode-desktop_#{version}_linux_arm64"
-      sha256 "23016dcb6e5ec6c46bb462115bea2e018b448450dc0bb8e3db3c0b9f3f5ddc37"
+      sha256 "6bd117870b3981bbf1781f86bf4e574c48584def855f894dd5604dd52a8bf544"
     end
   end
 
